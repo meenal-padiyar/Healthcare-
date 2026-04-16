@@ -1,0 +1,6 @@
+{
+  "name": "AuraHealth AI",
+  "description": "AI-powered early disease prediction system with offline-first support and personalized health recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
